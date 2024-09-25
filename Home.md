@@ -4,7 +4,7 @@ Integrantes:
 - Daniela Arango Gutierrez
 - Mateo Ramirez Rubio
 
-[Entregable](https://github.com/Davidag31/Proyecto-TopSoftware/wiki/Entregable)
+[Entregable](https://github.com/Davidag31/Proyecto-TopSoftware/wiki/Entregable:)
 
 [Funcionalidades Interesantes](https://github.com/Davidag31/Proyecto-TopSoftware/wiki/Funcionalidades-Interesantes)
 
