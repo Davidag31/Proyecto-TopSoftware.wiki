@@ -1,4 +1,5 @@
 # Logo Equipo:
+![image](https://github.com/user-attachments/assets/47bb9536-9778-407a-bf66-a188acb3fc30)
 
 # Modelo Verbal Definitivo:
 
