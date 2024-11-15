@@ -19,5 +19,7 @@
 ![image](https://github.com/user-attachments/assets/da8a0b0a-80b0-4adf-8bd8-fa22f4a0531e)
 ![image](https://github.com/user-attachments/assets/0f3864b7-068a-4321-954e-0074a60b5b3d)
 ![ssss](https://github.com/user-attachments/assets/98add809-c4f1-4a5b-b95c-f437d70f10df)
+### Tambien en el dominio: https://django-app-933439352565.us-central1.run.app/es/
+![image](https://github.com/user-attachments/assets/5917adfa-7083-4341-a598-9c03e2dc53ed)
 
 
