@@ -1,7 +1,20 @@
 ### -Se realizaron las correciones dadas en la entrega 1
+Diagrama arquitectura:
+
+
+![image](https://github.com/user-attachments/assets/e2c095b6-9d8e-47d1-be6e-fc9de5fa8e10)
+
+
+Diagrama clases actualizado:
+![image](https://github.com/user-attachments/assets/7730b45a-c999-435c-b4e4-4b560233727c)
+
+
 ### -Se implementaron dos idiomas, Ingles y Español:
 ![image](https://github.com/user-attachments/assets/03ad368e-0fe3-4e88-9c16-0d9443c4b752)
 ![image](https://github.com/user-attachments/assets/99cec547-46cc-4756-886c-7b3e48029f00)
+![image](https://github.com/user-attachments/assets/9cd30680-a433-4099-8ade-7de2a31920df)
+![image](https://github.com/user-attachments/assets/2366bb2e-40db-468c-9bb8-5be284736b2b)
+
 ### Se implementaron pruebas unitarias para create_record y login donde se comprueba el "happy path" y un caso excepcional o de error:
 ![image](https://github.com/user-attachments/assets/873b00d8-3fee-4ba9-b446-7d3fa01fba2f)
 ![image](https://github.com/user-attachments/assets/1d917f6c-2eec-4909-a849-7c3f68e05f87)
